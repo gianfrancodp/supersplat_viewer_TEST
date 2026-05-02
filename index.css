@@ -81,6 +81,22 @@ button {
 }
 
 /* branding link for third-party embeds */
+/* Overlay Title */
+#overlayTitle {
+  position: absolute;
+  top: max(16px, env(safe-area-inset-top));
+  left: max(16px, env(safe-area-inset-left));
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  padding: 20px 40px;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 8px;
+  pointer-events: auto;
+  white-space: nowrap;
+  z-index: 100;
+}
+
 #supersplatBranding {
   position: absolute;
   top: max(16px, env(safe-area-inset-top));
